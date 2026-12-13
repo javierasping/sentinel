@@ -4,7 +4,6 @@ description: "Keep one Pod on every eligible node for node-level agents and serv
 tags: [Kubernetes, CKAD, DaemonSets, Workloads]
 date: 2026-12-13T00:00:00+01:00
 weight: 50
-draft: true
 ---
 
 A **DaemonSet** ensures a Pod exists on every node that matches its selection rules. When an eligible node is added, the controller creates a Pod there. If a node no longer matches, its Pod is removed. We do not declare a fixed replica count as we do with a Deployment.

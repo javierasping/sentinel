@@ -7,7 +7,6 @@ weight: 70
 aliases:
   - /posts/kubernetes/ckad/09-security/19-custom-controllers/19-custom-controllers/
   - /posts/kubernetes/ckad/09-security/20-operator-framework/20-operator-framework/
-draft: true
 ---
 
 Kubernetes permite ampliar su API con una **CustomResourceDefinition (CRD)**. La CRD registra un nuevo tipo de objeto que podemos crear con manifiestos, igual que un Deployment. Pero registrar el tipo no implementa por sí solo el comportamiento de la aplicación.

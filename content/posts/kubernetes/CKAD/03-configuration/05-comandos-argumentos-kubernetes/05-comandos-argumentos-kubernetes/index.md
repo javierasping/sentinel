@@ -7,7 +7,6 @@ weight: 20
 aliases:
   - /posts/kubernetes/ckad/03-configuration/04-comandos-argumentos-docker/04-comandos-argumentos-docker/
   - /posts/kubernetes/ckad/03-configuration/05-solucion-lab-comandos-argumentos/05-solucion-lab-comandos-argumentos/
-draft: true
 ---
 
 Una imagen puede definir qué proceso arrancar y sus argumentos por defecto. En Kubernetes, command sustituye el ejecutable predeterminado de la imagen y args sustituye sus argumentos por defecto. Si no indicamos ninguno, se conservan los valores incluidos en la imagen.

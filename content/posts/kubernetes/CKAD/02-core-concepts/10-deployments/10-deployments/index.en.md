@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 80
 aliases:
   - /posts/kubernetes/ckad/02-core-concepts/11-solucion-lab-deployments/11-solucion-lab-deployments/
-draft: true
 ---
 
 A **Deployment** describes how we want an application to run without managing every Pod by hand. It maintains the replica count and manages ReplicaSets to roll out new versions. If you already know [Pods](/en/posts/kubernetes/ckad/02-core-concepts/04-recap-pods/04-recap-pods/) and [ReplicaSets](/en/posts/kubernetes/ckad/02-core-concepts/08-replicasets/08-replicasets/), the Deployment is the layer that coordinates their lifecycle.

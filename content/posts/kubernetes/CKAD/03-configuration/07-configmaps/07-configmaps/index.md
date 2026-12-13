@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 40
 aliases:
   - /posts/kubernetes/ckad/03-configuration/07-solucion-lab-configmaps/07-solucion-lab-configmaps/
-draft: true
 ---
 
 Una misma imagen puede necesitar un nivel de logs distinto en desarrollo y producción. Reconstruirla cada vez que cambia la configuración mezcla esos ajustes con el código. Un **ConfigMap** guarda datos de configuración que no son confidenciales y permite pasarlos al contenedor como variables de entorno o archivos.

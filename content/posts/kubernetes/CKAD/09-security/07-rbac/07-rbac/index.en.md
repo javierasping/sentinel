@@ -9,7 +9,6 @@ aliases:
   - /posts/kubernetes/ckad/09-security/08-solucion-lab-rbac/08-solucion-lab-rbac/
   - /posts/kubernetes/ckad/09-security/09-cluster-roles/09-cluster-roles/
   - /posts/kubernetes/ckad/09-security/10-solucion-lab-cluster-roles/10-solucion-lab-cluster-roles/
-draft: true
 ---
 
 After a request is authenticated, Kubernetes checks whether that identity can perform the action. With **RBAC**, we express permissions as combinations of resources and verbs, then assign them through bindings.

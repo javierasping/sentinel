@@ -7,7 +7,6 @@ weight: 20
 aliases:
   - /posts/kubernetes/ckad/03-configuration/04-comandos-argumentos-docker/04-comandos-argumentos-docker/
   - /posts/kubernetes/ckad/03-configuration/05-solucion-lab-comandos-argumentos/05-solucion-lab-comandos-argumentos/
-draft: true
 ---
 
 An image can define which process to start and its default arguments. In Kubernetes, command replaces the image's default executable and args replaces its default arguments. If we specify neither, the image defaults are used.

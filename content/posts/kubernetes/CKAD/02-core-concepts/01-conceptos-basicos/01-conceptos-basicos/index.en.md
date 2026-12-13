@@ -4,7 +4,6 @@ description: "How nodes are organized and which components work together to main
 tags: [Kubernetes, CKAD, Architecture]
 date: 2026-10-28T00:00:00+02:00
 weight: 10
-draft: true
 ---
 
 When we submit a manifest, Kubernetes does not run it directly on a node. A request first reaches the API, and several components work together to turn the declared state into running resources. Understanding that flow helps us diagnose issues without memorizing a list of processes.

@@ -6,7 +6,6 @@ date: 2026-12-13T00:00:00+01:00
 weight: 20
 aliases:
   - /posts/kubernetes/ckad/03-configuration/15-service-accounts/15-service-accounts/
-draft: true
 ---
 
 A **ServiceAccount** represents an application's identity within a namespace. It is different from the human identity used by kubectl. If a Pod needs to query the API, assign it an account and authorize only the required actions with RBAC.

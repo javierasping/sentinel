@@ -9,7 +9,6 @@ aliases:
   - /posts/kubernetes/ckad/07-services-networking/06-solucion-lab-ingress-networking-1/06-solucion-lab-ingress-networking-1/
   - /posts/kubernetes/ckad/07-services-networking/07-solucion-lab-ingress-networking-2/07-solucion-lab-ingress-networking-2/
   - /posts/kubernetes/ckad/07-services-networking/08-faq-rewrite-target/08-faq-rewrite-target/
-draft: true
 ---
 
 Un recurso **Ingress** describe cómo enrutar tráfico HTTP o HTTPS por host y path. Para que las reglas tengan efecto, el clúster necesita un **Ingress Controller** que observe el recurso y configure un proxy. Crear un Ingress sin controlador no publica una aplicación.

@@ -4,7 +4,6 @@ description: "Cómo se organizan los nodos y qué componentes colaboran para man
 tags: [Kubernetes, CKAD, Arquitectura]
 date: 2026-10-28T00:00:00+02:00
 weight: 10
-draft: true
 ---
 
 Cuando enviamos un manifiesto, Kubernetes no lo ejecuta directamente en el nodo. Primero recibe una petición a la API y varios componentes colaboran para convertir lo que hemos declarado en recursos funcionando. Entender ese recorrido ayuda a diagnosticar problemas sin memorizar una lista de procesos.

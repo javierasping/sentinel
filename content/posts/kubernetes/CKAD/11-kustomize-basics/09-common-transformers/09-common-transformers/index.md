@@ -7,7 +7,6 @@ weight: 30
 aliases:
   - /posts/kubernetes/ckad/11-kustomize-basics/10-image-transformer/10-image-transformer/
   - /posts/kubernetes/ckad/11-kustomize-basics/11-transformers-demo/11-transformers-demo/
-draft: true
 ---
 
 Kustomize puede aplicar un cambio común a varios manifiestos incluidos en una configuración. En lugar de editar cada Deployment y Service, declaramos transformaciones en kustomization.yaml y revisamos el resultado renderizado.

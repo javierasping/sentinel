@@ -4,7 +4,6 @@ description: "Cómo construir una imagen, publicarla en un registry y controlar 
 tags: [Kubernetes, CKAD, Docker, Imágenes]
 date: 2026-10-28T00:00:00+02:00
 weight: 10
-draft: true
 ---
 
 Una imagen empaqueta una aplicación y lo que necesita para arrancar. Kubernetes no la construye. El Pod indica qué referencia descargar y un runtime ejecuta el contenedor. Por eso debemos distinguir el registry, el nombre, el tag y las credenciales de acceso.

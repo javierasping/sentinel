@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 70
 aliases:
   - /posts/kubernetes/ckad/02-core-concepts/09-solucion-lab-replicasets/09-solucion-lab-replicasets/
-draft: true
 ---
 
 If an application needs several instances, a manually created Pod is not enough. When it is deleted, nothing replaces it. A **ReplicaSet** watches Pods that match its selector and creates or removes replicas until it reaches the declared count.

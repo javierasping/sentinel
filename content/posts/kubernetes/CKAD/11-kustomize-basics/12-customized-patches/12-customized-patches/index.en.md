@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/11-kustomize-basics/13-patch-types/13-patch-types/
   - /posts/kubernetes/ckad/11-kustomize-basics/14-patching-dictionaries/14-patching-dictionaries/
   - /posts/kubernetes/ckad/11-kustomize-basics/15-patching-lists/15-patching-lists/
-draft: true
 ---
 
 A common transformation affects several resources in a configuration. A **patch** changes specific fields on selected objects, for example scaling production replicas or adding an environment variable to a container.

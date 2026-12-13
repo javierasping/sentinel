@@ -7,7 +7,6 @@ weight: 10
 aliases:
   - /posts/kubernetes/ckad/09-security/02-authentication/02-authentication/
   - /posts/kubernetes/ckad/09-security/04-solucion-lab-kubeconfig/04-solucion-lab-kubeconfig/
-draft: true
 ---
 
 Antes de autorizar una petición, el API Server necesita saber quién la envía. Kubernetes puede autenticar mediante certificados de cliente, tokens o proveedores de identidad configurados por la plataforma. Los detalles dependen del clúster y los desarrolladores normalmente reciben las credenciales ya preparadas.

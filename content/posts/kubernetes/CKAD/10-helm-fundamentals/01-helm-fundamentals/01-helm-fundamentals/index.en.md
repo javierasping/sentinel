@@ -7,7 +7,6 @@ weight: 10
 aliases:
   - /posts/kubernetes/ckad/10-helm-fundamentals/02-install-helm/02-install-helm/
   - /posts/kubernetes/ckad/10-helm-fundamentals/03-solucion-lab-instalacion-helm/03-solucion-lab-instalacion-helm/
-draft: true
 ---
 
 A Kubernetes application often consists of several resources that need to work together. Keeping their manifests separate is fine for a small application. When we want to distribute it, install multiple instances, or configure different environments, we need a way to group and reuse that configuration. **Helm** does this with charts and releases.

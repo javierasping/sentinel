@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 70
 aliases:
   - /posts/kubernetes/ckad/02-core-concepts/09-solucion-lab-replicasets/09-solucion-lab-replicasets/
-draft: true
 ---
 
 Si necesitamos que una aplicación tenga varias instancias, un Pod creado a mano no basta. Si se elimina, nadie lo reemplaza. Un **ReplicaSet** observa Pods que coinciden con su selector y crea o elimina réplicas hasta alcanzar el número declarado.

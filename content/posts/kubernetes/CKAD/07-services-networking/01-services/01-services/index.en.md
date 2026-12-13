@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/02-core-concepts/14-services/14-services/
   - /posts/kubernetes/ckad/02-core-concepts/15-services-clusterip/15-services-clusterip/
   - /posts/kubernetes/ckad/02-core-concepts/16-solucion-lab-services/16-solucion-lab-services/
-draft: true
 ---
 
 Pods can be replaced and receive a different IP address. A **Service** provides a stable access point and selects the Pods that receive connections. It usually selects them by labels, so we can replace Pods without changing the name a client uses.

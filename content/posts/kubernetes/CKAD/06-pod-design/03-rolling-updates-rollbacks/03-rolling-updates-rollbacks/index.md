@@ -7,7 +7,6 @@ weight: 10
 aliases:
   - /posts/kubernetes/ckad/06-pod-design/04-updating-a-deployment/04-updating-a-deployment/
   - /posts/kubernetes/ckad/06-pod-design/05-solucion-lab-rolling-updates/05-solucion-lab-rolling-updates/
-draft: true
 ---
 
 Un Deployment puede reemplazar Pods antiguos por nuevos de forma gradual y así evitar detener toda la aplicación a la vez. La estrategia predeterminada es <code>RollingUpdate</code>. <code>Recreate</code> termina los Pods anteriores antes de crear los nuevos.

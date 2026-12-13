@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 30
 aliases:
   - /posts/kubernetes/ckad/06-pod-design/11-solucion-lab-jobs-cronjobs/11-solucion-lab-jobs-cronjobs/
-draft: true
 ---
 
 Un proceso que genera un informe o procesa un lote termina cuando acaba su trabajo. Un **Job** crea Pods para completar esa tarea y mantiene el estado de cuántas ejecuciones han terminado correctamente. Si lo que necesitamos es mantener una aplicación en marcha, usamos un [Deployment](/posts/kubernetes/ckad/02-core-concepts/10-deployments/10-deployments/).

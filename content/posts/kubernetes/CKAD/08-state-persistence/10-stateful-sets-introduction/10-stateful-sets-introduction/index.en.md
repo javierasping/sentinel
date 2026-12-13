@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/08-state-persistence/09-why-stateful-sets/09-why-stateful-sets/
   - /posts/kubernetes/ckad/08-state-persistence/11-headless-services/11-headless-services/
   - /posts/kubernetes/ckad/08-state-persistence/12-storage-in-stateful-sets/12-storage-in-stateful-sets/
-draft: true
 ---
 
 Some distributed applications distinguish their members by name and need each one to keep its own storage. A **StatefulSet** maintains a stable identity for each replica and can create a storage claim for every Pod. For an application without that requirement, a [Deployment](/en/posts/kubernetes/ckad/02-core-concepts/10-deployments/10-deployments/) is usually enough.

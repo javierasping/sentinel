@@ -9,7 +9,6 @@ aliases:
   - /posts/kubernetes/ckad/02-core-concepts/19-kubectl-explain/19-kubectl-explain/
   - /posts/kubernetes/ckad/02-core-concepts/20-solucion-test-comandos-imperativos/20-solucion-test-comandos-imperativos/
   - /posts/kubernetes/ckad/03-configuration/06-editar-pods-y-deployments/06-editar-pods-y-deployments/
-draft: true
 ---
 
 <code>kubectl</code> consulta la API de Kubernetes. Algunos comandos crean o modifican recursos directamente, mientras que los manifiestos declarativos describen el estado deseado. Saber trabajar de las dos formas ayuda a resolver una tarea rápida y a revisar o repetir una configuración.

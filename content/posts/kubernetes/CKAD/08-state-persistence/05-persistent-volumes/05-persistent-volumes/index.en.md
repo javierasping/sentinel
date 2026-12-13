@@ -7,7 +7,6 @@ weight: 20
 aliases:
   - /posts/kubernetes/ckad/08-state-persistence/06-persistent-volume-claims/06-persistent-volume-claims/
   - /posts/kubernetes/ckad/08-state-persistence/07-solucion-lab-persistent-volumes-claims/07-solucion-lab-persistent-volumes-claims/
-draft: true
 ---
 
 An application may need to keep data when a Pod is deleted or moved to another node. Kubernetes separates the application's request from the storage offered by the cluster:

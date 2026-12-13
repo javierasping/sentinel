@@ -4,7 +4,6 @@ description: "How to read a manifest and describe Kubernetes resources declarati
 tags: [Kubernetes, CKAD, YAML, Manifests]
 date: 2026-12-13T00:00:00+01:00
 weight: 30
-draft: true
 ---
 
 A manifest is a file describing the state we want for a resource. Kubernetes receives it through the API and tries to bring actual state closer to that description. YAML is the most common format. It organizes data with maps and lists.

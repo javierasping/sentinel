@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 30
 aliases:
   - /posts/kubernetes/ckad/05-observability/07-solucion-lab-monitoring/07-solucion-lab-monitoring/
-draft: true
 ---
 
 When an application fails, it is more useful to follow the evidence than to guess. Start with the affected object, inspect events, and expand the diagnosis based on the symptom.

@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 10
 aliases:
   - /posts/kubernetes/ckad/04-multi-container-pods/02-multi-container-pods-design-patterns/02-multi-container-pods-design-patterns/
-draft: true
 ---
 
 Several containers can live in one Pod when they need to run and scale together. Grouping services only because they belong to the same application is not enough. Kubernetes schedules them as one unit, and they share the Pod network. To share files, the Pod declares a volume that both containers mount.

@@ -4,7 +4,6 @@ description: "Mantén un Pod en cada nodo elegible para agentes y servicios asoc
 tags: [Kubernetes, CKAD, DaemonSets, Workloads]
 date: 2026-12-13T00:00:00+01:00
 weight: 50
-draft: true
 ---
 
 Un **DaemonSet** asegura que exista un Pod en cada nodo que cumpla sus reglas de selección. Si se añade un nodo elegible, el controlador crea allí un Pod. Si un nodo deja de cumplir las condiciones, elimina el Pod asociado. No declaramos un número fijo de réplicas como en un Deployment.

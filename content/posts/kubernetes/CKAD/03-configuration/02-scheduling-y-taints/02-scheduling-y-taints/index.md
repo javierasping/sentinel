@@ -10,7 +10,6 @@ aliases:
   - /posts/kubernetes/ckad/03-configuration/18-node-affinity/18-node-affinity/
   - /posts/kubernetes/ckad/03-configuration/19-solucion-lab-node-affinity/19-solucion-lab-node-affinity/
   - /posts/kubernetes/ckad/03-configuration/20-taints-tolerations-vs-node-affinity/20-taints-tolerations-vs-node-affinity/
-draft: true
 ---
 
 El **Scheduler** asigna un nodo a cada Pod que todavía no tiene uno. Comprueba los recursos disponibles y las restricciones definidas en el Pod y el nodo. Podemos orientar esa decisión con `nodeSelector` o **Node Affinity**. Los **taints** y **tolerations** sirven para apartar workloads de ciertos nodos.

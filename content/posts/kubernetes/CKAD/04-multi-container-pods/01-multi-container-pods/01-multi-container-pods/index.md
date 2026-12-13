@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 10
 aliases:
   - /posts/kubernetes/ckad/04-multi-container-pods/02-multi-container-pods-design-patterns/02-multi-container-pods-design-patterns/
-draft: true
 ---
 
 Podemos poner varios contenedores en un Pod cuando necesitan ejecutarse y escalar juntos. Que pertenezcan a la misma aplicación no es motivo suficiente. Kubernetes los programa como una unidad y comparten la red del Pod. Para compartir archivos, el Pod declara un volumen que ambos contenedores montan.

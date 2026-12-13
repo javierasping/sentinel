@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/02-core-concepts/05-pods-with-yaml/05-pods-with-yaml/
   - /posts/kubernetes/ckad/02-core-concepts/06-demo-pods-with-yaml/06-demo-pods-with-yaml/
   - /posts/kubernetes/ckad/02-core-concepts/07-solucion-lab-pods/07-solucion-lab-pods/
-draft: true
 ---
 
 Kubernetes programa **Pods**, no contenedores sueltos. Un Pod es la unidad más pequeña que podemos desplegar. Reúne uno o más contenedores que comparten red, almacenamiento declarado y ciclo de vida. Lo habitual es que cada Pod tenga un contenedor principal. Si dos procesos necesitan escalarse por separado, normalmente conviene ejecutarlos en Pods distintos.

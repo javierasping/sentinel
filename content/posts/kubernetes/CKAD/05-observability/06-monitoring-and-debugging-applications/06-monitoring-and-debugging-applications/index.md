@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 30
 aliases:
   - /posts/kubernetes/ckad/05-observability/07-solucion-lab-monitoring/07-solucion-lab-monitoring/
-draft: true
 ---
 
 Cuando una aplicación no funciona, es más útil seguir las señales que adivinar. Empieza por el objeto afectado, consulta los eventos y amplía el diagnóstico según el síntoma.

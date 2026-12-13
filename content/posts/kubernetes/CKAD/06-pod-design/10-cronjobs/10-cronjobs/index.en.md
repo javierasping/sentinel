@@ -4,7 +4,6 @@ description: "Schedule recurring Jobs and choose how overlapping executions are 
 tags: [Kubernetes, CKAD, CronJobs, Jobs]
 date: 2026-10-28T00:00:00+02:00
 weight: 40
-draft: true
 ---
 
 A **CronJob** creates Jobs on a schedule. Its specification contains the schedule and a Job template. The Job defines the Pod template.

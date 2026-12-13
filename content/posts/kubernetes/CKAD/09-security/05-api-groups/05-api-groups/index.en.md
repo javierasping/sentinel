@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/09-security/15-api-versions/15-api-versions/
   - /posts/kubernetes/ckad/09-security/16-api-deprecations/16-api-deprecations/
   - /posts/kubernetes/ckad/09-security/17-solucion-lab-api-versions-deprecations/17-solucion-lab-api-versions-deprecations/
-draft: true
 ---
 
 Every manifest specifies an apiVersion and kind. The API groups related resources. A Pod belongs to the core group and uses v1. A Deployment belongs to apps and commonly uses apps/v1. A Job belongs to batch and uses batch/v1.

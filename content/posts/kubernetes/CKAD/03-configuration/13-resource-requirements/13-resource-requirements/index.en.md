@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 60
 aliases:
   - /posts/kubernetes/ckad/03-configuration/14-solucion-lab-resource-requirements/14-solucion-lab-resource-requirements/
-draft: true
 ---
 
 The Scheduler needs to know whether a node has enough capacity for a Pod. It uses the **requests** declared by its containers. **Limits** set the maximum CPU or memory each container can use.
