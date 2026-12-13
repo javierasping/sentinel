@@ -1,21 +1,39 @@
-MIT License
+# Licencias de Sentinel
 
-Copyright (c) 2020 hugo-toha
+Sentinel reúne software, contenido editorial y recursos de terceros. No existe una única licencia que conceda los mismos derechos sobre todo el repositorio.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Software y tema Toha
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+El tema Toha declara su software bajo la licencia MIT. El texto de Toha v4.17.0 se conserva en [LICENSE-MIT](LICENSE-MIT) y en su [fuente oficial](https://raw.githubusercontent.com/hugo-themes/toha/v4.17.0/LICENSE). También se conserva, sin cambios, el aviso MIT que estaba anteriormente en la raíz de Sentinel en [LICENSE-MIT-LEGACY](LICENSE-MIT-LEGACY). Sus avisos de copyright se mantienen tal como fueron distribuidos.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Estos archivos no conceden por sí solos una licencia general sobre los artículos, las imágenes ni los demás contenidos editoriales originales de Sentinel. Cada licencia se aplica al software y a los materiales cubiertos por ella.
+
+El aviso que antes estaba en la raíz no delimitaba expresamente los archivos cubiertos. Este documento describe la organización de licencias actual y no pretende revocar, modificar ni determinar el alcance de permisos que pudieran haberse concedido válidamente con versiones anteriores. El alcance de esos permisos puede depender de la versión y del contexto en que se distribuyó.
+
+## Contenido editorial original
+
+Los contenidos originales cuyos derechos correspondan a Francisco Javier Cruces Doval se rigen por [LICENSE-CONTENT](LICENSE-CONTENT). Ese documento permite leer, aprender, aplicar los conocimientos técnicos y compartir enlaces a las publicaciones originales. No concede una licencia abierta general para copiar, republicar, traducir, redistribuir o explotar comercialmente las obras protegidas.
+
+## Materiales de terceros
+
+Hugo, las dependencias, las tipografías, los logotipos, los iconos, las imágenes, los fragmentos de código y cualquier otro material de terceros conservan sus propios avisos y condiciones. Ninguno de estos documentos cambia las licencias o la autoría de esos materiales. Comprueba los avisos que acompañan a cada componente o recurso.
+
+# Sentinel licensing
+
+Sentinel contains software, editorial content and third-party resources. No single license grants the same rights over the entire repository.
+
+## Software and the Toha theme
+
+The Toha theme declares its software under the MIT License. The license text from Toha v4.17.0 is preserved in [LICENSE-MIT](LICENSE-MIT) and at its [official source](https://raw.githubusercontent.com/hugo-themes/toha/v4.17.0/LICENSE). The MIT notice previously found at the root of Sentinel is also preserved unchanged in [LICENSE-MIT-LEGACY](LICENSE-MIT-LEGACY). Their copyright notices remain as distributed.
+
+These files do not by themselves grant a general license to Sentinel's articles, images or other original editorial content. Each license applies to the software and materials it covers.
+
+The former root notice did not expressly identify the files it covered. This document describes the current license organization and does not purport to revoke, modify or determine the scope of permissions that may have been validly granted with earlier versions. Their scope may depend on the version and distribution context.
+
+## Original editorial content
+
+Original content for which Francisco Javier Cruces Doval holds the rights is governed by [LICENSE-CONTENT](LICENSE-CONTENT). It permits reading, learning, applying technical knowledge and sharing links to the original publications. It does not grant a general open license to copy, republish, translate, redistribute or commercially exploit protected works.
+
+## Third-party materials
+
+Hugo, dependencies, fonts, logos, icons, images, code excerpts and other third-party materials retain their own notices and terms. None of these documents changes their licenses or authorship. Check the notices supplied with each component or resource.

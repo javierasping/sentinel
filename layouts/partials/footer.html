@@ -34,7 +34,7 @@
   {{ if $siteData.site }}
     {{ $siteConfig := $siteData.site }}
     {{ if $siteConfig.copyright }}
-      {{ $copyrightNotice = $siteConfig.copyright }}
+      {{ $copyrightNotice = printf "© %s %s" (now.Format "2006") $siteConfig.copyright }}
     {{ end }}
   {{ end }}
 

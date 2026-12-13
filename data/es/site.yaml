@@ -1,10 +1,9 @@
 # Copyright Notice
-copyright: © 2023 Copyright.
+copyright: Francisco Javier Cruces Doval. Todos los derechos reservados.
 
 # A disclaimer notice for the footer. Make sure you have set "params.footer.disclaimer.enable: true" in your `config.yaml` file.
-disclaimer: "This theme is under MIT license. So, you can use it for non-commercial, commercial, or private uses.
-You can modify or distribute the theme without requiring any permission from the theme author.
-However, the theme author does not provide any warranty or takes any liability for any issue with the theme."
+disclaimer: >-
+  El tema Toha se distribuye bajo la licencia MIT. Puedes consultar el texto de Toha y los avisos conservados en [LICENSE-MIT](https://github.com/javierasping/sentinel/blob/main/LICENSE-MIT). Esa licencia no concede por sí sola derechos generales sobre los contenidos originales de Sentinel. Consulta las [condiciones de uso del contenido](https://github.com/javierasping/sentinel/blob/main/LICENSE-CONTENT). Los materiales de terceros conservan sus propias licencias.
 
 # Meta description for your site.  This will help the search engines to find your site.
 description: Portafolio y blog personal de Francisco Javier Cruces Doval
