@@ -1,3 +1,4 @@
 resources/*
 node_modules/*
 public/*
+/packages/hugoautogen/node_modules/
