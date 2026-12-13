@@ -1,0 +1,16 @@
+<mxfile host="app.diagrams.net" modified="2026-11-19T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="kustomization-file" name="Kustomization file">
+    <mxGraphModel dx="1200" dy="500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="title" value="The kustomization.yaml file defines the build" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#17324D;" vertex="1" parent="1"><mxGeometry x="80" y="22" width="1040" height="48" as="geometry"/></mxCell>
+        <mxCell id="directory" value="k8s/ directory&#xa;&#xa;nginx-deployment.yaml&#xa;&#xa;nginx-service.yaml" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FB;strokeColor=#3973AC;fontSize=16;" vertex="1" parent="1"><mxGeometry x="55" y="125" width="300" height="240" as="geometry"/></mxCell>
+        <mxCell id="kustomization" value="kustomization.yaml&#xa;&#xa;resources: Deployment + Service&#xa;&#xa;labels: company=KodeKloud" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF7EF;strokeColor=#3B8A59;fontSize=17;" vertex="1" parent="1"><mxGeometry x="440" y="125" width="320" height="240" as="geometry"/></mxCell>
+        <mxCell id="build" value="kustomize build k8s&#xa;&#xa;Rendered YAML&#xa;resources + label" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=17;" vertex="1" parent="1"><mxGeometry x="845" y="125" width="300" height="240" as="geometry"/></mxCell>
+        <mxCell id="note" value="build displays the output; it does not apply it to the cluster" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDE9E7;strokeColor=#C0504D;fontSize=17;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="300" y="410" width="600" height="54" as="geometry"/></mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="directory" target="kustomization"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="kustomization" target="build"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

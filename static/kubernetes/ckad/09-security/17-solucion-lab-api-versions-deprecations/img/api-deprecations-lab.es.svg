@@ -1,0 +1,47 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img" aria-labelledby="title desc">
+  <ns0:title id="title">Lab 162 · Versiones y deprecaciones de API</ns0:title>
+  <ns0:desc id="desc">La referencia actual ofrece RBAC solo en v1; el paso v1alpha1 es específico de un clúster antiguo del curso.</ns0:desc>
+  <ns0:defs>
+    <ns0:marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <ns0:path d="M0 0 10 5 0 10z" fill="#40566f" />
+    </ns0:marker>
+    <ns0:style>text{font-family:Inter,Arial,sans-serif;fill:#172b4d}.title{font-size:28px;font-weight:700}.h{font-size:20px;font-weight:700}.p{font-size:16px}.small{font-size:15px}.line{stroke:#40566f;stroke-width:3;fill:none;marker-end:url(#arrow)}</ns0:style>
+  </ns0:defs>
+  <ns0:rect width="1120" height="700" fill="#f7f9fc" />
+  <ns0:text x="560" y="60" class="title" text-anchor="middle">Lab 162 · Versiones y deprecaciones de API</ns0:text>
+  <ns0:rect x="35" y="115" width="320" height="230" rx="18" fill="#eaf2ff" stroke="#4b78bb" stroke-width="2" />
+  <ns0:text x="195" y="158" class="h" text-anchor="middle">1. Descubrimiento</ns0:text>
+  <ns0:text x="195" y="202" class="p" text-anchor="middle">
+    <ns0:tspan x="195" dy="0">SHORTNAMES: deploy, rs, cj,</ns0:tspan>
+    <ns0:tspan x="195" dy="25">crd/crds</ns0:tspan>
+    <ns0:tspan x="195" dy="25">Job → batch/v1</ns0:tspan>
+    <ns0:tspan x="195" dy="25">preferredVersion desde</ns0:tspan>
+    <ns0:tspan x="195" dy="25">/apis/&lt;grupo&gt;</ns0:tspan>
+  </ns0:text>
+  <ns0:rect x="390" y="115" width="320" height="230" rx="18" fill="#fff3dc" stroke="#d79221" stroke-width="2" />
+  <ns0:text x="560" y="158" class="h" text-anchor="middle">2. Control plane</ns0:text>
+  <ns0:text x="560" y="202" class="p" text-anchor="middle">
+    <ns0:tspan x="560" dy="0">Verifica que la versión exista.</ns0:tspan>
+    <ns0:tspan x="560" dy="25">Respalda el manifiesto fuera de</ns0:tspan>
+    <ns0:tspan x="560" dy="25">manifests.</ns0:tspan>
+    <ns0:tspan x="560" dy="25">runtime-config requiere reinicio</ns0:tspan>
+    <ns0:tspan x="560" dy="25">seguro.</ns0:tspan>
+  </ns0:text>
+  <ns0:rect x="745" y="115" width="320" height="230" rx="18" fill="#e5f5ed" stroke="#39815b" stroke-width="2" />
+  <ns0:text x="925" y="158" class="h" text-anchor="middle">3. Migrar Ingress</ns0:text>
+  <ns0:text x="925" y="202" class="p" text-anchor="middle">
+    <ns0:tspan x="925" dy="0">Instala kubectl-convert.</ns0:tspan>
+    <ns0:tspan x="925" dy="25">Convierte a networking.k8s.io/v1.</ns0:tspan>
+    <ns0:tspan x="925" dy="25">Revisa backend y pathType antes de</ns0:tspan>
+    <ns0:tspan x="925" dy="25">aplicar.</ns0:tspan>
+  </ns0:text>
+  <ns0:path d="M360 230h28" class="line" />
+  <ns0:path d="M715 230h28" class="line" />
+  <ns0:rect x="55" y="405" width="1010" height="78" rx="15" fill="#eef2f8" stroke="#718096" stroke-width="2" />
+  <ns0:text x="560" y="451" class="h" text-anchor="middle">proxy y API discovery  →  runtime-config  →  plugin convert  →  dry-run server y apply</ns0:text>
+  <ns0:rect x="55" y="535" width="1010" height="100" rx="15" fill="#fff7ed" stroke="#c2410c" stroke-width="2" />
+  <ns0:text x="560" y="575" class="small" text-anchor="middle">
+    <ns0:tspan x="560" dy="0">La referencia actual ofrece RBAC solo en v1; el paso v1alpha1 es específico de un clúster</ns0:tspan>
+    <ns0:tspan x="560" dy="24">antiguo del curso.</ns0:tspan>
+  </ns0:text>
+</ns0:svg>

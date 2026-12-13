@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Transform a container image with Kustomize</title>
+  <desc id="desc">The images transformation matches the original nginx image and can change its name to haproxy and its tag to 2.4. The web container name stays the same.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker></defs>
+  <rect width="1200" height="500" rx="24" fill="#f7f9fc"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">images changes the image, not the container name</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#22364a">
+    <rect x="50" y="145" width="290" height="210" rx="18" fill="#eef4fb" stroke="#3973ac" stroke-width="2"/><text x="195" y="185" font-size="19" font-weight="700">deployment.yaml</text><text x="195" y="237" font-size="16">container name: web</text><text x="195" y="282" font-size="18">image: nginx:1.26</text>
+    <rect x="455" y="120" width="300" height="260" rx="18" fill="#eaf7ef" stroke="#3b8a59" stroke-width="2"/><text x="605" y="160" font-size="19" font-weight="700">kustomization.yaml</text><text x="605" y="218" font-size="17">images:</text><text x="605" y="252" font-size="16">- name: nginx</text><text x="605" y="286" font-size="16">newName: haproxy</text><text x="605" y="320" font-size="16">newTag: "2.4"</text>
+    <rect x="860" y="145" width="290" height="210" rx="18" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/><text x="1005" y="185" font-size="19" font-weight="700">Build output</text><text x="1005" y="237" font-size="16">container name: web</text><text x="1005" y="282" font-size="18">image: haproxy:2.4</text>
+  </g>
+  <g fill="none" stroke="#526579" stroke-width="2.5" marker-end="url(#arrow)"><path d="M340 250 L450 250"/><path d="M755 250 L855 250"/></g>
+  <text x="600" y="435" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#526579">kustomize build shows the change; kubectl apply -k applies it.</text>
+</svg>

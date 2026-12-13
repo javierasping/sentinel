@@ -1,0 +1,23 @@
+<mxfile host="app.diagrams.net" modified="2026-11-19T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="managing-directories" name="Managing directories">
+    <mxGraphModel dx="1200" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Each component declares; the root composes" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#17324D;" vertex="1" parent="1"><mxGeometry x="80" y="22" width="1040" height="48" as="geometry"/></mxCell>
+        <mxCell id="api" value="api/&#xa;Deployment + Service&#xa;kustomization.yaml" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FB;strokeColor=#3973AC;fontSize=16;" vertex="1" parent="1"><mxGeometry x="35" y="95" width="265" height="130" as="geometry"/></mxCell>
+        <mxCell id="database" value="database/&#xa;Deployment + Service&#xa;kustomization.yaml" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF7EF;strokeColor=#3B8A59;fontSize=16;" vertex="1" parent="1"><mxGeometry x="325" y="95" width="265" height="130" as="geometry"/></mxCell>
+        <mxCell id="cache" value="cache/&#xa;Deployment + Service&#xa;kustomization.yaml" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7E6;strokeColor=#D6A84F;fontSize=16;" vertex="1" parent="1"><mxGeometry x="615" y="95" width="265" height="130" as="geometry"/></mxCell>
+        <mxCell id="kafka" value="kafka/&#xa;Deployment + Service&#xa;kustomization.yaml" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F2EBFA;strokeColor=#9673B9;fontSize=16;" vertex="1" parent="1"><mxGeometry x="905" y="95" width="265" height="130" as="geometry"/></mxCell>
+        <mxCell id="root" value="k8s/kustomization.yaml&#xa;&#xa;resources: api/, database/, cache/, kafka/&#xa;each child directory declares its own manifests" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F4ED;strokeColor=#3B8A59;fontSize=17;" vertex="1" parent="1"><mxGeometry x="250" y="310" width="700" height="128" as="geometry"/></mxCell>
+        <mxCell id="build" value="kustomize build k8s&#xa;renders for review; does not apply" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=16;" vertex="1" parent="1"><mxGeometry x="100" y="490" width="420" height="72" as="geometry"/></mxCell>
+        <mxCell id="apply" value="kubectl apply -k k8s&#xa;applies to the current context's cluster" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDE9E7;strokeColor=#C0504D;fontSize=16;" vertex="1" parent="1"><mxGeometry x="680" y="490" width="420" height="72" as="geometry"/></mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="api" target="root"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="database" target="root"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="cache" target="root"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="kafka" target="root"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="root" target="build"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;" edge="1" parent="1" source="root" target="apply"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

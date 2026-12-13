@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Kustomize: una base y tres overlays</title>
+  <desc id="desc">Una base con Deployment, Service y una réplica se combina con overlays de desarrollo, staging y producción para renderizar cada variante.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+    <style>
+      text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#172033}
+      .title{font-size:29px;font-weight:750}.label{font-size:20px;font-weight:700}.body{font-size:17px}.small{font-size:15px;fill:#475569}.card{stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="650" rx="24" fill="#f8fafc"/>
+  <text x="44" y="56" class="title">Kustomize: una base, tres overlays</text>
+  <text x="44" y="86" class="small">Los recursos compartidos se reutilizan; cada entorno declara su diferencia.</text>
+  <path d="M300 323 H350 V151 H390 M350 323 V326 H390 M350 323 V501 H390" fill="none" stroke="#64748b" stroke-width="3"/>
+  <path d="M650 151 H744 M650 326 H744 M650 501 H744" fill="none" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="44" y="175" width="256" height="296" rx="18" fill="#e0f2fe" stroke="#0284c7" class="card"/>
+  <text x="70" y="218" class="label">Base compartida</text>
+  <text x="70" y="263" class="body">Deployment + Service</text>
+  <text x="70" y="298" class="body">Imagen y puertos</text>
+  <line x1="70" y1="327" x2="274" y2="327" stroke="#7dd3fc" stroke-width="2"/>
+  <text x="70" y="366" class="small">Valor por defecto</text>
+  <text x="70" y="405" class="label">replicas: 1</text>
+  <text x="70" y="444" class="small">base/kustomization.yaml</text>
+  <rect x="390" y="101" width="260" height="100" rx="16" fill="#ecfccb" stroke="#65a30d" class="card"/>
+  <text x="414" y="139" class="label">Development</text>
+  <text x="414" y="173" class="body">Sin patch · usa el default</text>
+  <rect x="390" y="276" width="260" height="100" rx="16" fill="#fef3c7" stroke="#d97706" class="card"/>
+  <text x="414" y="314" class="label">Staging</text>
+  <text x="414" y="348" class="body">Patch · replicas: 2</text>
+  <rect x="390" y="451" width="260" height="100" rx="16" fill="#ffe4e6" stroke="#e11d48" class="card"/>
+  <text x="414" y="489" class="label">Production</text>
+  <text x="414" y="523" class="body">Patch · replicas: 5</text>
+  <rect x="744" y="101" width="410" height="100" rx="16" fill="#fff" stroke="#94a3b8" class="card"/>
+  <text x="773" y="140" class="label">Manifiesto renderizado</text>
+  <text x="773" y="174" class="body">Deployment + Service · replicas: 1</text>
+  <rect x="744" y="276" width="410" height="100" rx="16" fill="#fff" stroke="#94a3b8" class="card"/>
+  <text x="773" y="315" class="label">Manifiesto renderizado</text>
+  <text x="773" y="349" class="body">Deployment + Service · replicas: 2</text>
+  <rect x="744" y="451" width="410" height="100" rx="16" fill="#fff" stroke="#94a3b8" class="card"/>
+  <text x="773" y="490" class="label">Manifiesto renderizado</text>
+  <text x="773" y="524" class="body">Deployment + Service · replicas: 5</text>
+  <text x="744" y="600" class="small">kubectl kustomize inspecciona · kubectl apply -k aplica</text>
+</svg>

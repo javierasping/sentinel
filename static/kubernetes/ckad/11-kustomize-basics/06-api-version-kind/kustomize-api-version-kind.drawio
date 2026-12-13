@@ -1,0 +1,14 @@
+<mxfile host="app.diagrams.net" modified="2026-11-19T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="kustomize-api-version-kind" name="Kustomize apiVersion and kind">
+    <mxGraphModel dx="1200" dy="450" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="450" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Two headers, two purposes" style="text;html=1;align=center;verticalAlign=middle;fontSize=25;fontStyle=1;fontColor=#17324D;" vertex="1" parent="1"><mxGeometry x="80" y="22" width="1040" height="48" as="geometry"/></mxCell>
+        <mxCell id="input" value="Input: kustomization.yaml&#xa;&#xa;apiVersion: kustomize.config.k8s.io/v1beta1&#xa;kind: Kustomization&#xa;&#xa;resources: [...]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF7EF;strokeColor=#3B8A59;fontSize=17;fontFamily=Courier New;" vertex="1" parent="1"><mxGeometry x="55" y="100" width="480" height="270" as="geometry"/></mxCell>
+        <mxCell id="output" value="Output: Kubernetes resource&#xa;&#xa;apiVersion: apps/v1&#xa;kind: Deployment&#xa;&#xa;metadata: ..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FB;strokeColor=#3973AC;fontSize=17;fontFamily=Courier New;" vertex="1" parent="1"><mxGeometry x="665" y="100" width="480" height="270" as="geometry"/></mxCell>
+        <mxCell id="note" value="The configuration header does not become a cluster resource." style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#773B39;" vertex="1" parent="1"><mxGeometry x="200" y="398" width="800" height="32" as="geometry"/></mxCell>
+        <mxCell id="edge" value="kustomize build" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#526579;strokeWidth=2;fontSize=13;" edge="1" parent="1" source="input" target="output"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="24.7.17" type="device">
+  <diagram id="crd-flight-ticket-en" name="CRD, custom resource, and controller">
+    <mxGraphModel dx="1100" dy="690" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="690" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="CRD, custom resource, and controller" style="text;html=1;align=center;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#172b4d;" vertex="1" parent="1">
+          <mxGeometry x="35" y="25" width="1030" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="card0" value="&lt;b&gt;CustomResourceDefinition&lt;/b&gt;&lt;br&gt;Registers FlightTicket, the flights.com group, scope, and OpenAPI schema." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaf2ff;strokeColor=#4b78bb;strokeWidth=2;fontSize=18;fontColor=#172b4d;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="35" y="125" width="320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="card1" value="&lt;b&gt;Custom resource&lt;/b&gt;&lt;br&gt;The API server validates and stores the object. kubectl can create and read it." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3dc;strokeColor=#d79221;strokeWidth=2;fontSize=18;fontColor=#172b4d;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="390" y="125" width="320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="card2" value="&lt;b&gt;Custom controller&lt;/b&gt;&lt;br&gt;Reconciles state and calls the external API. A finalizer coordinates external cleanup." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f5ed;strokeColor=#39815b;strokeWidth=2;fontSize=18;fontColor=#172b4d;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="745" y="125" width="320" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#40566f;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="card0" target="card1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#40566f;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="card1" target="card2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="flow" value="apiextensions.k8s.io/v1  →  flights.com/v1  →  booking reconciliation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eef2f8;strokeColor=#718096;strokeWidth=2;fontSize=19;fontStyle=1;fontColor=#172b4d;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="405" width="980" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="The CRD registers the API. Without a controller, FlightTicket is only data; no ticket is booked." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#c2410c;strokeWidth=2;fontSize=17;fontColor=#7c2d12;align=center;verticalAlign=middle;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="525" width="980" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

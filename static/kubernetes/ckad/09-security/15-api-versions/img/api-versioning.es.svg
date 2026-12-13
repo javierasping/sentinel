@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760" role="img" aria-labelledby="title desc">
+  <title id="title">Versiones de la API de Kubernetes</title><desc id="desc">Etapas Alpha, Beta y GA, descubrimiento de la versión preferida y conversión a la versión de almacenamiento por recurso.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#40566f"/></marker><style>text{font-family:Inter,Arial,sans-serif;fill:#172b4d}.title{font-size:30px;font-weight:700}.h{font-size:21px;font-weight:700}.p{font-size:17px}.small{font-size:15px}.box{stroke-width:2;rx:18}.line{stroke:#40566f;stroke-width:3;fill:none;marker-end:url(#arrow)}</style></defs>
+  <rect width="1120" height="760" fill="#f7f9fc"/>
+  <text x="560" y="52" text-anchor="middle" class="title">Madurez y representación de las APIs</text>
+  <rect x="55" y="92" width="300" height="166" fill="#fff3dc" stroke="#d79221" class="box"/><text x="205" y="130" text-anchor="middle" class="h">Alpha · v1alpha1</text><text x="80" y="168" class="p"><tspan x="80">Experimental, puede cambiar</tspan><tspan x="80" dy="27">o retirarse sin aviso.</tspan><tspan x="80" dy="27">Normalmente deshabilitada.</tspan></text>
+  <path d="M365 175h62" class="line"/>
+  <rect x="435" y="92" width="300" height="166" fill="#eaf2ff" stroke="#4b78bb" class="box"/><text x="585" y="130" text-anchor="middle" class="h">Beta · v1beta1</text><text x="460" y="168" class="p"><tspan x="460">Más probada, aún puede</tspan><tspan x="460" dy="27">cambiar. Nuevas APIs no se</tspan><tspan x="460" dy="27">habilitan desde Kubernetes 1.24.</tspan></text>
+  <path d="M745 175h62" class="line"/>
+  <rect x="815" y="92" width="250" height="166" fill="#e5f5ed" stroke="#39815b" class="box"/><text x="940" y="130" text-anchor="middle" class="h">GA · v1</text><text x="840" y="168" class="p"><tspan x="840">Estable, para uso</tspan><tspan x="840" dy="27">general, con política</tspan><tspan x="840" dy="27">de compatibilidad.</tspan></text>
+  <rect x="55" y="302" width="1010" height="106" fill="#eef2f8" stroke="#9aa9bb" class="box"/><text x="560" y="340" text-anchor="middle" class="h">Descubrimiento del API server</text><text x="560" y="375" text-anchor="middle" class="p">GET /apis/&lt;grupo&gt; → versiones servidas + preferredVersion</text>
+  <path d="M560 416v48" class="line"/>
+  <rect x="55" y="475" width="260" height="142" fill="#fff" stroke="#65758b" class="box"/><text x="185" y="516" text-anchor="middle" class="h">Cliente</text><text x="185" y="553" text-anchor="middle" class="p">apiVersion elegido</text><text x="185" y="582" text-anchor="middle" class="small">p. ej. grupo/v1beta1</text>
+  <path d="M325 545h75" class="line"/>
+  <rect x="410" y="475" width="290" height="142" fill="#eaf2ff" stroke="#4b78bb" class="box"/><text x="555" y="516" text-anchor="middle" class="h">API server</text><text x="555" y="553" text-anchor="middle" class="p">Convierte entre versiones</text><text x="555" y="582" text-anchor="middle" class="small">preferida ≠ almacenamiento</text>
+  <path d="M710 545h75" class="line"/>
+  <rect x="795" y="475" width="270" height="142" fill="#e5f5ed" stroke="#39815b" class="box"/><text x="930" y="516" text-anchor="middle" class="h">Almacenamiento</text><text x="930" y="553" text-anchor="middle" class="p">versión activa por recurso</text><text x="930" y="582" text-anchor="middle" class="small">el cambio no reescribe todo</text>
+  <text x="560" y="692" text-anchor="middle" class="small">runtime-config controla versiones servidas · feature-gates controla funciones de componentes</text>
+</svg>

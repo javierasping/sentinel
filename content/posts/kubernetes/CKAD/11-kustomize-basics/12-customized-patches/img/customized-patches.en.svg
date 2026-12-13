@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="430" viewBox="0 0 1080 430" role="img" aria-labelledby="title desc">
+<title id="title">Kustomize patches</title><desc id="desc">Resources pass through a target selector and are customized with JSON Patch or Strategic Merge to produce reviewable YAML.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="1080" height="430" rx="24" fill="#f8fafc"/><text x="540" y="52" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#172554">Patches: select and modify</text>
+<g font-family="Inter,Arial,sans-serif" text-anchor="middle" fill="#172554">
+<rect x="40" y="165" width="205" height="100" rx="18" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/><text x="142" y="205" font-size="19" font-weight="700">Resources</text><text x="142" y="235" font-size="15">Deployment · Service</text>
+<rect x="300" y="165" width="215" height="100" rx="18" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/><text x="407" y="205" font-size="19" font-weight="700">target</text><text x="407" y="235" font-size="15">kind · name · selectors</text>
+<rect x="585" y="90" width="220" height="105" rx="18" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/><text x="695" y="130" font-size="19" font-weight="700">JSON Patch</text><text x="695" y="160" font-size="15">operation · path · value</text>
+<rect x="585" y="235" width="220" height="105" rx="18" fill="#f5f3ff" stroke="#a78bfa" stroke-width="2"/><text x="695" y="275" font-size="19" font-weight="700">Strategic Merge</text><text x="695" y="305" font-size="15">resource fragment</text>
+<rect x="875" y="165" width="165" height="100" rx="18" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><text x="957" y="205" font-size="18" font-weight="700">YAML</text><text x="957" y="235" font-size="15">kustomize build</text>
+</g><g stroke="#475569" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M245 215H290"/><path d="M515 200L575 145"/><path d="M515 230L575 285"/><path d="M805 145L865 200"/><path d="M805 285L865 230"/></g>
+</svg>
