@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/09-security/15-api-versions/15-api-versions/
   - /posts/kubernetes/ckad/09-security/16-api-deprecations/16-api-deprecations/
   - /posts/kubernetes/ckad/09-security/17-solucion-lab-api-versions-deprecations/17-solucion-lab-api-versions-deprecations/
-draft: true
 ---
 
 Cada manifiesto indica una apiVersion y un kind. La API agrupa recursos relacionados. Pod pertenece al grupo core y se declara como v1. Deployment pertenece a apps y suele declararse como apps/v1. Job pertenece a batch y usa batch/v1.

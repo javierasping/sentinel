@@ -7,7 +7,6 @@ weight: 30
 aliases:
   - /posts/kubernetes/ckad/11-kustomize-basics/10-image-transformer/10-image-transformer/
   - /posts/kubernetes/ckad/11-kustomize-basics/11-transformers-demo/11-transformers-demo/
-draft: true
 ---
 
 Kustomize can apply a shared change to several manifests included in a configuration. Instead of editing each Deployment and Service, we declare transformations in kustomization.yaml and inspect the rendered result.

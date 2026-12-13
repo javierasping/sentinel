@@ -4,7 +4,6 @@ description: "Configure processes with env, envFrom, references to other resourc
 tags: [Kubernetes, CKAD, Configuration, Environment Variables]
 date: 2026-10-28T00:00:00+02:00
 weight: 30
-draft: true
 ---
 
 Applications often receive part of their configuration through environment variables. Kubernetes lets us declare them in a container, read them from a ConfigMap or Secret, and expose selected Pod data through the Downward API.

@@ -9,7 +9,6 @@ aliases:
   - /posts/kubernetes/ckad/02-core-concepts/19-kubectl-explain/19-kubectl-explain/
   - /posts/kubernetes/ckad/02-core-concepts/20-solucion-test-comandos-imperativos/20-solucion-test-comandos-imperativos/
   - /posts/kubernetes/ckad/03-configuration/06-editar-pods-y-deployments/06-editar-pods-y-deployments/
-draft: true
 ---
 
 <code>kubectl</code> queries the Kubernetes API. Some commands create or change resources directly, while declarative manifests describe the desired state. Knowing both helps us handle a quick task and review or repeat a configuration.

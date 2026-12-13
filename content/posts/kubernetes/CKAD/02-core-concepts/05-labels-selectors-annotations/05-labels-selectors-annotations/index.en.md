@@ -7,7 +7,6 @@ weight: 50
 aliases:
   - /posts/kubernetes/ckad/06-pod-design/01-pod-design/01-pod-design/
   - /posts/kubernetes/ckad/06-pod-design/02-solucion-lab-labels-selectors/02-solucion-lab-labels-selectors/
-draft: true
 ---
 
 Kubernetes creates many objects, and names are not enough to group them. **Labels** are key-value pairs we attach to resources to classify them. A **selector** finds resources that meet certain conditions. A Service uses one to find its Pods, and a ReplicaSet uses one to identify the Pods it maintains.

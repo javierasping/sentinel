@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/03-configuration/10-seguridad-docker/10-seguridad-docker/
   - /posts/kubernetes/ckad/03-configuration/11-security-contexts/11-security-contexts/
   - /posts/kubernetes/ckad/03-configuration/12-solucion-lab-security-contexts/12-solucion-lab-security-contexts/
-draft: true
 ---
 
 A **Security Context** controls how a Pod or container runs. It defines the user and group, Linux capabilities, filesystem access, and other restrictions. It is part of the application configuration and helps limit the impact of a vulnerability.

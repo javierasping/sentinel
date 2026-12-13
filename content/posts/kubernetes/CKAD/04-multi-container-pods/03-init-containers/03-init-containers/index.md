@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 20
 aliases:
   - /posts/kubernetes/ckad/04-multi-container-pods/04-solucion-lab-init-containers/04-solucion-lab-init-containers/
-draft: true
 ---
 
 Un **Init Container** realiza una tarea antes de que arranquen los contenedores de aplicación. Kubernetes los inicia en orden y espera a que cada uno termine correctamente. Podemos usarlos para preparar archivos, descargar datos o esperar a que una dependencia esté disponible. Así evitamos meter esa lógica en la imagen principal.

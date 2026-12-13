@@ -4,7 +4,6 @@ description: "How to build an image, publish it to a registry, and control how K
 tags: [Kubernetes, CKAD, Docker, Images]
 date: 2026-10-28T00:00:00+02:00
 weight: 10
-draft: true
 ---
 
 An image packages an application and what it needs to start. Kubernetes does not build it. A Pod specifies which reference to pull, and a runtime starts the container. That is why we need to distinguish the registry, image name, tag, and access credentials.

@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 20
 aliases:
   - /posts/kubernetes/ckad/02-core-concepts/03-aclaracion-docker-deprecation/03-aclaracion-docker-deprecation/
-draft: true
 ---
 
 When getting started with Kubernetes, it is easy to think Docker is what runs containers in the cluster. To clear that up, it helps to distinguish the tool used to build an image, the image format, and the runtime that executes containers on a node.

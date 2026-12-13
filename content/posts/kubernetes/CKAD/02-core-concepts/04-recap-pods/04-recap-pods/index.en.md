@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/02-core-concepts/05-pods-with-yaml/05-pods-with-yaml/
   - /posts/kubernetes/ckad/02-core-concepts/06-demo-pods-with-yaml/06-demo-pods-with-yaml/
   - /posts/kubernetes/ckad/02-core-concepts/07-solucion-lab-pods/07-solucion-lab-pods/
-draft: true
 ---
 
 Kubernetes schedules **Pods**, not standalone containers. A Pod is the smallest unit we can deploy. It groups one or more containers that share networking, declared storage, and a lifecycle. Most Pods have one main container. When two processes need to scale independently, they usually belong in separate Pods.

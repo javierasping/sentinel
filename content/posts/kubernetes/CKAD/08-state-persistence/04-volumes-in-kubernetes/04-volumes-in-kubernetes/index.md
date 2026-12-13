@@ -7,7 +7,6 @@ weight: 10
 aliases:
   - /posts/kubernetes/ckad/08-state-persistence/01-introduction-to-docker-storage/01-introduction-to-docker-storage/
   - /posts/kubernetes/ckad/08-state-persistence/02-storage-in-docker/02-storage-in-docker/
-draft: true
 ---
 
 El sistema de archivos escribible de un contenedor pertenece a esa instancia. Si el contenedor se reemplaza, sus cambios pueden perderse. Un volumen añade almacenamiento al Pod y lo monta en la ruta que necesita cada contenedor.

@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 60
 aliases:
   - /posts/kubernetes/ckad/02-core-concepts/13-solucion-lab-namespaces/13-solucion-lab-namespaces/
-draft: true
 ---
 
 Un **Namespace** es una división lógica dentro del clúster. Permite que varios equipos o entornos utilicen nombres iguales sin mezclar sus recursos. No crea otro clúster y tampoco debe tratarse como una barrera de seguridad por sí sola.

@@ -7,7 +7,6 @@ weight: 50
 aliases:
   - /posts/kubernetes/ckad/03-configuration/08-solucion-lab-secrets/08-solucion-lab-secrets/
   - /posts/kubernetes/ckad/03-configuration/09-cifrado-secrets-en-reposo/09-cifrado-secrets-en-reposo/
-draft: true
 ---
 
 A **Secret** separates credentials and other sensitive data from an application's main manifest. Kubernetes can expose it as environment variables or files. The resource helps organize access, but does not by itself guarantee that the value is encrypted or that only an authorized person can read it.

@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 80
 aliases:
   - /posts/kubernetes/ckad/02-core-concepts/11-solucion-lab-deployments/11-solucion-lab-deployments/
-draft: true
 ---
 
 Un **Deployment** describe cómo queremos ejecutar una aplicación sin gestionar cada Pod a mano. Mantiene el número de réplicas y administra ReplicaSets para desplegar nuevas versiones. Si ya conoces los [Pods](/posts/kubernetes/ckad/02-core-concepts/04-recap-pods/04-recap-pods/) y [ReplicaSets](/posts/kubernetes/ckad/02-core-concepts/08-replicasets/08-replicasets/), el Deployment es la capa que coordina su ciclo de vida.

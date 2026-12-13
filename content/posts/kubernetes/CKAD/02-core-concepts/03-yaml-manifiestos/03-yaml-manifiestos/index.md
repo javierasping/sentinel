@@ -4,7 +4,6 @@ description: "Cómo leer la estructura de un manifiesto y describir recursos de 
 tags: [Kubernetes, CKAD, YAML, Manifiestos]
 date: 2026-12-13T00:00:00+01:00
 weight: 30
-draft: true
 ---
 
 Un manifiesto es un archivo que describe el estado que queremos para un recurso. Kubernetes lo recibe a través de su API e intenta acercar el estado real a esa descripción. El formato más habitual es YAML. Organiza los datos mediante mapas y listas.

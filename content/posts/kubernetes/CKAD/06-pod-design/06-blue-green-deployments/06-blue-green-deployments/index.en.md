@@ -7,7 +7,6 @@ weight: 20
 aliases:
   - /posts/kubernetes/ckad/06-pod-design/07-canary-deployments/07-canary-deployments/
   - /posts/kubernetes/ckad/06-pod-design/08-solucion-lab-deployment-strategies/08-solucion-lab-deployment-strategies/
-draft: true
 ---
 
 Blue-Green and Canary strategies let us introduce a new version with more control than replacing every Pod at once. Kubernetes provides Deployments and Services for these flows. A Service alone does not offer weighted traffic percentages.

@@ -7,7 +7,6 @@ weight: 10
 aliases:
   - /posts/kubernetes/ckad/08-state-persistence/01-introduction-to-docker-storage/01-introduction-to-docker-storage/
   - /posts/kubernetes/ckad/08-state-persistence/02-storage-in-docker/02-storage-in-docker/
-draft: true
 ---
 
 A container's writable filesystem belongs to that instance. When the container is replaced, its changes may be lost. A volume adds storage to the Pod and mounts it at the path each container needs.

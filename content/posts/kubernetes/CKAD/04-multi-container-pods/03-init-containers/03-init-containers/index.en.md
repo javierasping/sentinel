@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 20
 aliases:
   - /posts/kubernetes/ckad/04-multi-container-pods/04-solucion-lab-init-containers/04-solucion-lab-init-containers/
-draft: true
 ---
 
 An **init container** performs work before application containers start. Kubernetes runs init containers in order and waits for each one to complete successfully before starting the application. We can use them to prepare files, download data, or wait for a dependency. This keeps that logic out of the main image.

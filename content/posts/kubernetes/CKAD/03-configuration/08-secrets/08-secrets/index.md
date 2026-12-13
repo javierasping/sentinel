@@ -7,7 +7,6 @@ weight: 50
 aliases:
   - /posts/kubernetes/ckad/03-configuration/08-solucion-lab-secrets/08-solucion-lab-secrets/
   - /posts/kubernetes/ckad/03-configuration/09-cifrado-secrets-en-reposo/09-cifrado-secrets-en-reposo/
-draft: true
 ---
 
 Un **Secret** permite separar credenciales y otros datos sensibles del manifiesto principal de la aplicación. Kubernetes puede exponerlo como variables de entorno o archivos. El recurso ayuda a organizar el acceso, pero por sí solo no garantiza que el dato esté cifrado ni que solo una persona autorizada pueda leerlo.

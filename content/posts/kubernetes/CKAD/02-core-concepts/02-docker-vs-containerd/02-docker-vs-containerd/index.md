@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 20
 aliases:
   - /posts/kubernetes/ckad/02-core-concepts/03-aclaracion-docker-deprecation/03-aclaracion-docker-deprecation/
-draft: true
 ---
 
 Al empezar con Kubernetes es fácil pensar que Docker es quien pone en marcha los contenedores del clúster. Para aclararlo, conviene distinguir la herramienta con la que construimos una imagen, el formato de esa imagen y el runtime que ejecuta los contenedores en un nodo.

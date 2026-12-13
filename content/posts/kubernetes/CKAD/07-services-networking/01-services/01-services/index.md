@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/02-core-concepts/14-services/14-services/
   - /posts/kubernetes/ckad/02-core-concepts/15-services-clusterip/15-services-clusterip/
   - /posts/kubernetes/ckad/02-core-concepts/16-solucion-lab-services/16-solucion-lab-services/
-draft: true
 ---
 
 Los Pods pueden sustituirse y recibir otra dirección IP. Un **Service** ofrece un punto de acceso estable y selecciona los Pods que recibirán las conexiones. Normalmente esa selección se hace con labels, de modo que podemos reemplazar Pods sin cambiar el nombre al que se conecta la aplicación cliente.

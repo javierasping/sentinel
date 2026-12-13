@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/11-kustomize-basics/07-managing-directories/07-managing-directories/
   - /posts/kubernetes/ckad/11-kustomize-basics/08-managing-directories-demo/08-managing-directories-demo/
   - /posts/kubernetes/ckad/11-kustomize-basics/17-components/17-components/
-draft: true
 ---
 
 A **base** groups resources and values shared by several deployments. An **overlay** starts from that base and declares the differences for one environment, such as replica count, an image, or an extra resource. This keeps one common definition and makes changes between development and production clear.

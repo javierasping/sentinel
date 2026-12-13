@@ -7,7 +7,6 @@ weight: 50
 aliases:
   - /posts/kubernetes/ckad/06-pod-design/01-pod-design/01-pod-design/
   - /posts/kubernetes/ckad/06-pod-design/02-solucion-lab-labels-selectors/02-solucion-lab-labels-selectors/
-draft: true
 ---
 
 Kubernetes crea muchos objetos y sus nombres no bastan para agruparlos. Las **labels** son pares clave-valor que añadimos a los recursos para clasificarlos. Un **selector** busca recursos que cumplen ciertas condiciones. Un Service lo usa para encontrar sus Pods y un ReplicaSet para identificar los Pods que debe mantener.

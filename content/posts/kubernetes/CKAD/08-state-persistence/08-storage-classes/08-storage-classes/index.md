@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 30
 aliases:
   - /posts/kubernetes/ckad/08-state-persistence/03-volume-driver-plugins/03-volume-driver-plugins/
-draft: true
 ---
 
 Una **StorageClass** describe cómo aprovisionar un tipo de almacenamiento. Sin ella, alguien puede crear un PV de forma estática y una claim compatible lo enlaza. Con aprovisionamiento dinámico, un PVC que solicita la clase puede provocar que el provisioner cree un volumen.

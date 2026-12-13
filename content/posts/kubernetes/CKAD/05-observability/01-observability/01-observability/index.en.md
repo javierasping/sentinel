@@ -7,7 +7,6 @@ weight: 10
 aliases:
   - /posts/kubernetes/ckad/05-observability/02-liveness-probes/02-liveness-probes/
   - /posts/kubernetes/ckad/05-observability/03-solucion-lab-readiness-liveness/03-solucion-lab-readiness-liveness-probes/
-draft: true
 ---
 
 A process that is still running does not necessarily mean the application can handle requests. Kubernetes cannot infer that by looking at the container either. Each **probe** helps Kubernetes decide whether to stop sending traffic, restart the container, or wait for the application to start.

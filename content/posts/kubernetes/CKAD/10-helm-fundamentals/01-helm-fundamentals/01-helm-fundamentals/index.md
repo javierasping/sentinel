@@ -7,7 +7,6 @@ weight: 10
 aliases:
   - /posts/kubernetes/ckad/10-helm-fundamentals/02-install-helm/02-install-helm/
   - /posts/kubernetes/ckad/10-helm-fundamentals/03-solucion-lab-instalacion-helm/03-solucion-lab-instalacion-helm/
-draft: true
 ---
 
 Una aplicación de Kubernetes suele componerse de varios recursos que deben funcionar juntos. Mantener sus manifiestos por separado está bien para una aplicación pequeña. Cuando queremos distribuirla, instalar varias instancias o configurar distintos entornos, necesitamos agrupar y reutilizar esa configuración. **Helm** nos permite hacerlo con charts y releases.

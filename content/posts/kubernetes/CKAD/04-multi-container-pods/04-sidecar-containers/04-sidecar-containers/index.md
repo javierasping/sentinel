@@ -4,7 +4,6 @@ description: "Cómo un contenedor auxiliar comparte el ciclo de vida de un Pod y
 tags: [Kubernetes, CKAD, Sidecar, Pods]
 date: 2026-12-13T00:00:00+01:00
 weight: 30
-draft: true
 ---
 
 Un **sidecar** acompaña al contenedor principal para añadir una función que la aplicación no necesita implementar por sí misma. Puede recopilar logs, renovar archivos o actuar como proxy local. Ambos contenedores viven en el mismo Pod, comparten su red y pueden montar un volumen común.

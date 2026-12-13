@@ -10,7 +10,6 @@ aliases:
   - /posts/kubernetes/ckad/11-kustomize-basics/04-kustomization-file/04-kustomization-file/
   - /posts/kubernetes/ckad/11-kustomize-basics/05-kustomize-output/05-kustomize-output/
   - /posts/kubernetes/ckad/11-kustomize-basics/06-api-version-kind/06-api-version-kind/
-draft: true
 ---
 
 When an application has several configurations, copying all its manifests for development, testing, and production means repeating every common change. **Kustomize** starts with ordinary YAML resources and applies declarative customizations from a kustomization.yaml file.

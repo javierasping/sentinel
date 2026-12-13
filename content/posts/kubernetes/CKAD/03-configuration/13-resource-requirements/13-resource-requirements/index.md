@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 60
 aliases:
   - /posts/kubernetes/ckad/03-configuration/14-solucion-lab-resource-requirements/14-solucion-lab-resource-requirements/
-draft: true
 ---
 
 El Scheduler necesita saber si un nodo tiene capacidad para colocar un Pod. Para eso mira las **requests** que declaran sus contenedores. Los **limits** marcan el máximo de CPU o memoria que puede usar cada contenedor.

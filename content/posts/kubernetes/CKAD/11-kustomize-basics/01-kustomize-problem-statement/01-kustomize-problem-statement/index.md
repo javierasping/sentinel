@@ -10,7 +10,6 @@ aliases:
   - /posts/kubernetes/ckad/11-kustomize-basics/04-kustomization-file/04-kustomization-file/
   - /posts/kubernetes/ckad/11-kustomize-basics/05-kustomize-output/05-kustomize-output/
   - /posts/kubernetes/ckad/11-kustomize-basics/06-api-version-kind/06-api-version-kind/
-draft: true
 ---
 
 Cuando una aplicación tiene varias configuraciones, copiar todos sus manifiestos para desarrollo, pruebas y producción obliga a repetir en cada copia los cambios comunes. **Kustomize** permite partir de recursos YAML normales y aplicarles personalizaciones declarativas desde un archivo kustomization.yaml.

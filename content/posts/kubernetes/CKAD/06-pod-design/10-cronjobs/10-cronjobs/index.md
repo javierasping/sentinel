@@ -4,7 +4,6 @@ description: "Programa Jobs recurrentes y decide cómo tratar las ejecuciones so
 tags: [Kubernetes, CKAD, CronJobs, Jobs]
 date: 2026-10-28T00:00:00+02:00
 weight: 40
-draft: true
 ---
 
 Un **CronJob** crea Jobs siguiendo una programación. La especificación contiene el calendario y una plantilla de Job. El Job define la plantilla del Pod.

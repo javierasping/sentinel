@@ -6,7 +6,6 @@ tags: [Kubernetes, CKAD, Helm, Charts, Releases]
 weight: 20
 aliases:
   - /posts/kubernetes/ckad/10-helm-fundamentals/05-solucion-lab-helm-concepts/05-solucion-lab-helm-concepts/
-draft: true
 ---
 
 In the [Helm introduction](/en/posts/kubernetes/ckad/10-helm-fundamentals/01-helm-fundamentals/01-helm-fundamentals/), we saw that a chart groups templates and values, and each installation is a release. Now we will follow the usual workflow. We will find a chart, inspect it, install it, and review what changed.

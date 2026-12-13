@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 20
 aliases:
   - /posts/kubernetes/ckad/05-observability/05-solucion-lab-logging/05-solucion-lab-logging/
-draft: true
 ---
 
 When a container exits or an application returns an error, logs are often the first clue. Kubernetes captures the process's standard output and error. We can inspect them with `kubectl logs` without logging into a node.

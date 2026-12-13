@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 40
 aliases:
   - /posts/kubernetes/ckad/03-configuration/07-solucion-lab-configmaps/07-solucion-lab-configmaps/
-draft: true
 ---
 
 The same image may need a different log level in development and production. Rebuilding it whenever the configuration changes mixes those settings with application code. A **ConfigMap** stores non-confidential configuration data and lets us pass it to a container as environment variables or files.

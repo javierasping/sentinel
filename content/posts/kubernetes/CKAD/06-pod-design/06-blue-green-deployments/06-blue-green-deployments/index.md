@@ -7,7 +7,6 @@ weight: 20
 aliases:
   - /posts/kubernetes/ckad/06-pod-design/07-canary-deployments/07-canary-deployments/
   - /posts/kubernetes/ckad/06-pod-design/08-solucion-lab-deployment-strategies/08-solucion-lab-deployment-strategies/
-draft: true
 ---
 
 Blue-Green y Canary permiten introducir una versión nueva con más control que reemplazar todos los Pods de golpe. Kubernetes aporta Deployments y Services para construir estos flujos. Un Service por sí solo no permite asignar porcentajes ponderados de tráfico.

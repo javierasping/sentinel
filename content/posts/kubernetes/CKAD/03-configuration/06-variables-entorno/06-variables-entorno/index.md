@@ -4,7 +4,6 @@ description: "Configura procesos mediante env, envFrom, referencias a otros recu
 tags: [Kubernetes, CKAD, Configuración, Variables de entorno]
 date: 2026-10-28T00:00:00+02:00
 weight: 30
-draft: true
 ---
 
 Una aplicación suele recibir parte de su configuración mediante variables de entorno. Kubernetes permite declararlas en el contenedor, leerlas desde un ConfigMap o Secret y exponer algunos datos del propio Pod mediante Downward API.

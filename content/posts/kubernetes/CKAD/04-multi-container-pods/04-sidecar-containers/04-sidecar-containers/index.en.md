@@ -4,7 +4,6 @@ description: "How a helper container shares a Pod lifecycle and what native side
 tags: [Kubernetes, CKAD, Sidecar, Pods]
 date: 2026-12-13T00:00:00+01:00
 weight: 30
-draft: true
 ---
 
 A **sidecar** accompanies the main container to add a capability the application does not need to implement itself. It might collect logs, refresh files, or act as a local proxy. Both containers live in the same Pod, share its network, and can mount a common volume.

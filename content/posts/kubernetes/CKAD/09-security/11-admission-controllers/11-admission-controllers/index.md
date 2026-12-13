@@ -8,7 +8,6 @@ aliases:
   - /posts/kubernetes/ckad/09-security/12-solucion-lab-admission-controllers/12-solucion-lab-admission-controllers/
   - /posts/kubernetes/ckad/09-security/13-validating-and-mutating-admission-controllers/13-validating-and-mutating-admission-controllers/
   - /posts/kubernetes/ckad/09-security/14-solucion-lab-validating-mutating-admission-controllers/14-solucion-lab-validating-mutating-admission-controllers/
-draft: true
 ---
 
 Cuando una petición llega al API Server, primero se autentica la identidad y se comprueba si tiene autorización. Después pasa a la fase de **admission**. Los admission controllers pueden modificar o rechazar el objeto antes de que Kubernetes lo almacene.

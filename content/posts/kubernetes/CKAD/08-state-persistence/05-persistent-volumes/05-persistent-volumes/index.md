@@ -7,7 +7,6 @@ weight: 20
 aliases:
   - /posts/kubernetes/ckad/08-state-persistence/06-persistent-volume-claims/06-persistent-volume-claims/
   - /posts/kubernetes/ckad/08-state-persistence/07-solucion-lab-persistent-volumes-claims/07-solucion-lab-persistent-volumes-claims/
-draft: true
 ---
 
 Una aplicación puede necesitar conservar datos aunque un Pod se elimine o cambie de nodo. Kubernetes separa la petición de la aplicación del almacenamiento que ofrece el clúster:

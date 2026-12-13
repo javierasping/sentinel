@@ -6,7 +6,6 @@ date: 2026-10-28T00:00:00+02:00
 weight: 30
 aliases:
   - /posts/kubernetes/ckad/06-pod-design/11-solucion-lab-jobs-cronjobs/11-solucion-lab-jobs-cronjobs/
-draft: true
 ---
 
 A process that generates a report or processes a batch finishes when its work is done. A **Job** creates Pods to complete that task and tracks how many executions have succeeded. If we need to keep an application running, we use a [Deployment](/en/posts/kubernetes/ckad/02-core-concepts/10-deployments/10-deployments/).

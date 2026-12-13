@@ -7,7 +7,6 @@ weight: 20
 aliases:
   - /posts/kubernetes/ckad/07-services-networking/02-developing-network-policies/02-developing-network-policies/
   - /posts/kubernetes/ckad/07-services-networking/03-solucion-lab-network-policies/03-solucion-lab-network-policies/
-draft: true
 ---
 
 Un **NetworkPolicy** declara qué tráfico puede entrar o salir de un conjunto de Pods. Las políticas se aplican a nivel de red entre direcciones IP. No sustituyen TLS, la autenticación de la aplicación ni la autorización de la API de Kubernetes. Para que filtren tráfico, el plugin CNI del clúster debe implementar NetworkPolicies.
