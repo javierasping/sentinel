@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" role="img" aria-labelledby="title desc">
+  <title id="title">Two different headers</title>
+  <desc id="desc">apiVersion and kind in kustomization.yaml identify the Kustomize configuration. The resulting manifests have their own apiVersion and kind, such as apps/v1 and Deployment.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker></defs>
+  <rect width="1200" height="450" rx="24" fill="#f7f9fc"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Two headers, two purposes</text>
+  <rect x="55" y="100" width="480" height="270" rx="18" fill="#eaf7ef" stroke="#3b8a59" stroke-width="2"/>
+  <text x="295" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#17324d">Input: kustomization.yaml</text>
+  <rect x="90" y="165" width="410" height="160" rx="12" fill="#fff" stroke="#82b366"/>
+  <text x="120" y="204" font-family="monospace" font-size="16" fill="#22364a">apiVersion: kustomize.config.k8s.io/v1beta1</text>
+  <text x="120" y="237" font-family="monospace" font-size="16" fill="#22364a">kind: Kustomization</text>
+  <text x="120" y="283" font-family="monospace" font-size="16" fill="#22364a">resources: [...]</text>
+  <rect x="665" y="100" width="480" height="270" rx="18" fill="#eef4fb" stroke="#3973ac" stroke-width="2"/>
+  <text x="905" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#17324d">Output: Kubernetes resource</text>
+  <rect x="700" y="165" width="410" height="160" rx="12" fill="#fff" stroke="#6c8ebf"/>
+  <text x="730" y="204" font-family="monospace" font-size="16" fill="#22364a">apiVersion: apps/v1</text>
+  <text x="730" y="237" font-family="monospace" font-size="16" fill="#22364a">kind: Deployment</text>
+  <text x="730" y="283" font-family="monospace" font-size="16" fill="#22364a">metadata: ...</text>
+  <path d="M535 235 L655 235" fill="none" stroke="#526579" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="595" y="209" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#526579">build</text>
+  <text x="600" y="415" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#773b39">The configuration header does not become a cluster resource.</text>
+</svg>

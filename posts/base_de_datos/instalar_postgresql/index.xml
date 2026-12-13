@@ -5,8 +5,17 @@
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Actualiza los repositorios e instala PostgreSQL&lt;/strong&gt;:&lt;/p&gt;
 &lt;p&gt;Primero, asegúrate de que tu sistema esté actualizado e instala PostgreSQL:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt update
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-260abb21b72811581ae8c77931b5a376-0"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt update
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt install postgresql
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"sudo apt update\nsudo apt install postgresql\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Verifica que el servicio esté en funcionamiento&lt;/strong&gt;:&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;strong&gt;Verifica que el servicio esté en funcionamiento&lt;/strong&gt;:&lt;/p&gt;
+&lt;p&gt;Después de la instalación, asegúrate de que el servicio de PostgreSQL esté en funcionamiento:&lt;/p&gt;
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-260abb21b72811581ae8c77931b5a376-1"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl status postgresql
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"sudo systemctl status postgresql\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;p&gt;Deberías ver un mensaje que indique que el servicio está activo (running).&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item></channel></rss>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Compose manifests from multiple directories</title>
+  <desc id="desc">API, database, cache, and Kafka each keep a local kustomization listing their manifests. A root kustomization references those directories and produces a unified configuration.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker></defs>
+  <rect width="1200" height="600" rx="24" fill="#f7f9fc"/>
+  <text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Each component declares; the root composes</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#22364a">
+    <rect x="35" y="95" width="265" height="130" rx="16" fill="#eef4fb" stroke="#3973ac" stroke-width="2"/><text x="167" y="133" font-size="18" font-weight="700">api/</text><text x="167" y="164" font-size="14">Deployment + Service</text><text x="167" y="194" font-size="14">kustomization.yaml</text>
+    <rect x="325" y="95" width="265" height="130" rx="16" fill="#eaf7ef" stroke="#3b8a59" stroke-width="2"/><text x="457" y="133" font-size="18" font-weight="700">database/</text><text x="457" y="164" font-size="14">Deployment + Service</text><text x="457" y="194" font-size="14">kustomization.yaml</text>
+    <rect x="615" y="95" width="265" height="130" rx="16" fill="#fff7e6" stroke="#d6a84f" stroke-width="2"/><text x="747" y="133" font-size="18" font-weight="700">cache/</text><text x="747" y="164" font-size="14">Deployment + Service</text><text x="747" y="194" font-size="14">kustomization.yaml</text>
+    <rect x="905" y="95" width="265" height="130" rx="16" fill="#f2ebfa" stroke="#9673b9" stroke-width="2"/><text x="1037" y="133" font-size="18" font-weight="700">kafka/</text><text x="1037" y="164" font-size="14">Deployment + Service</text><text x="1037" y="194" font-size="14">kustomization.yaml</text>
+    <rect x="250" y="310" width="700" height="128" rx="18" fill="#e5f4ed" stroke="#3b8a59" stroke-width="2"/><text x="600" y="348" font-size="19" font-weight="700">k8s/kustomization.yaml</text><text x="600" y="382" font-size="15">resources: api/, database/, cache/, kafka/</text><text x="600" y="413" font-size="14">each child directory declares its own manifests</text>
+    <rect x="100" y="490" width="420" height="72" rx="14" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/><text x="310" y="521" font-size="17" font-weight="700">kustomize build k8s</text><text x="310" y="545" font-size="14">renders for review; does not apply</text>
+    <rect x="680" y="490" width="420" height="72" rx="14" fill="#fde9e7" stroke="#c0504d" stroke-width="2"/><text x="890" y="521" font-size="17" font-weight="700">kubectl apply -k k8s</text><text x="890" y="545" font-size="14">applies to the current context's cluster</text>
+  </g>
+  <g fill="none" stroke="#526579" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M167 225 L330 305"/><path d="M457 225 L500 305"/><path d="M747 225 L700 305"/><path d="M1037 225 L870 305"/>
+    <path d="M470 438 L360 485"/><path d="M730 438 L840 485"/>
+  </g>
+</svg>

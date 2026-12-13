@@ -3,7 +3,7 @@
 &lt;h3 id="stage-preparation"&gt;Stage preparation&lt;/h3&gt;
 &lt;p&gt;To create the VPN I will add a new FortiGate to the stage.&lt;/p&gt;
 &lt;p&gt;So let&amp;rsquo;s proceed to set it up, the first thing will be to know the IP that the DHCP has given you:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;FortiGate-VM64-KVM login: admin
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-263921f677707536ec73c4c6bd67c637-0"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;FortiGate-VM64-KVM login: admin
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;Password:
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;You are forced to change your password. Please input a new password.
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;New Password:
@@ -20,4 +20,6 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; speed: 1000Mbps &lt;span style="color:#f92672"&gt;(&lt;/span&gt;Duplex: full&lt;span style="color:#f92672"&gt;)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; FEC: none
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; FEC_cap: none
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;This IP given to me for DHCP will be configured as static.&lt;/p&gt;</description></item></channel></rss>
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"FortiGate-VM64-KVM login: admin\nPassword:\nYou are forced to change your password. Please input a new password.\nNew Password:\nConfirm Password:\nWelcome!\n\nFortiGate-VM64-KVM # get system interface physical port1\n== [onboard]\n\t==[port1]\n\t\tmode: dhcp\n\t\tip: 192.168.122.22 255.255.255.0\n\t\tipv6: ::/0\n\t\tstatus: up\n\t\tspeed: 1000Mbps (Duplex: full)\n\t\tFEC: none\n\t\tFEC_cap: none\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;p&gt;This IP given to me for DHCP will be configured as static.&lt;/p&gt;</description></item></channel></rss>

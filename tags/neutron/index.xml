@@ -12,6 +12,8 @@
 &lt;p&gt;Antes de comenzar, asegúrate de haber completado todos los posts anteriores.&lt;/p&gt;
 &lt;h2 id="instalar-los-componentes"&gt;Instalar los componentes&lt;/h2&gt;
 &lt;p&gt;Instalaremos el agente Linux Bridge en el nodo de cómputo:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;vagrant@compute01:~$ sudo apt install -y neutron-linuxbridge-agent
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="configurar-el-componente-común"&gt;Configurar el componente común&lt;/h2&gt;
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-e1545cafd48d9041c5099d974e3c4667-0"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;vagrant@compute01:~$ sudo apt install -y neutron-linuxbridge-agent
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"vagrant@compute01:~$ sudo apt install -y neutron-linuxbridge-agent\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;h2 id="configurar-el-componente-común"&gt;Configurar el componente común&lt;/h2&gt;
 &lt;p&gt;Editaremos el archivo &lt;code&gt;/etc/neutron/neutron.conf&lt;/code&gt; para configurar la autenticación y la cola de mensajes.&lt;/p&gt;</description></item></channel></rss>

@@ -3,5 +3,36 @@
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Configura el archivo de configuración de MariaDB&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Primero, edita el archivo de configuración de MariaDB para permitir conexiones desde direcciones IP específicas. Abre el archivo &lt;code&gt;/etc/mysql/mariadb.conf.d/50-server.cnf&lt;/code&gt; con un editor de texto, por ejemplo, &lt;code&gt;nano&lt;/code&gt;:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Busca la línea que comienza con &lt;code&gt;bind-address&lt;/code&gt; y cámbiala para que acepte conexiones desde cualquier dirección IP. Puedes hacer que acepte conexiones desde todas las IPs con:&lt;/p&gt;</description></item></channel></rss>
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-10e0e793cfb2675109a3230285145973-0"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;p&gt;Busca la línea que comienza con &lt;code&gt;bind-address&lt;/code&gt; y cámbiala para que acepte conexiones desde cualquier dirección IP. Puedes hacer que acepte conexiones desde todas las IPs con:&lt;/p&gt;
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-10e0e793cfb2675109a3230285145973-1"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;bind-address &lt;span style="color:#f92672"&gt;=&lt;/span&gt; 0.0.0.0
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"bind-address = 0.0.0.0\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;p&gt;Si prefieres permitir conexiones solo desde direcciones IP específicas, reemplaza &lt;code&gt;0.0.0.0&lt;/code&gt; con las direcciones IP deseadas, separadas por comas. Guarda el archivo y cierra el editor (&lt;code&gt;Ctrl+X&lt;/code&gt;, luego &lt;code&gt;Y&lt;/code&gt; para confirmar los cambios y &lt;code&gt;Enter&lt;/code&gt; para salir en &lt;code&gt;nano&lt;/code&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Reinicia el servicio de MariaDB&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Para que los cambios surtan efecto, reinicia el servicio de MariaDB:&lt;/p&gt;
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-10e0e793cfb2675109a3230285145973-2"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl restart mariadb
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"sudo systemctl restart mariadb\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Instala el cliente de MariaDB en la máquina desde la que quieres conectarte&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;En la máquina cliente (desde la que deseas acceder al servidor MariaDB), instala el cliente de MariaDB. En Debian o Ubuntu, puedes hacerlo con:&lt;/p&gt;
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-10e0e793cfb2675109a3230285145973-3"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt update
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt install mariadb-client
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"sudo apt update\nsudo apt install mariadb-client\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Conéctate al servidor MariaDB desde la máquina cliente&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Finalmente, usa el cliente de MariaDB para conectarte al servidor. Reemplaza &lt;code&gt;usuario&lt;/code&gt;, &lt;code&gt;servidor_ip&lt;/code&gt; y &lt;code&gt;base_de_datos&lt;/code&gt; con el nombre de usuario, la dirección IP del servidor y la base de datos a la que deseas acceder, respectivamente:&lt;/p&gt;
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-10e0e793cfb2675109a3230285145973-4"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;mysql -u usuario -p -h servidor_ip
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"mysql -u usuario -p -h servidor_ip\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;p&gt;Cuando se te solicite, ingresa la contraseña del usuario que has configurado en el servidor MariaDB.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description></item></channel></rss>

@@ -6,4 +6,5 @@
 &lt;/ul&gt;
 &lt;p&gt;We&amp;rsquo;ll use &lt;code&gt;virsh&lt;/code&gt; commands, libguestfs tools where applicable, and standard utilities inside the guest (growpart, resize2fs, xfs_growfs, LVM). I&amp;rsquo;ll include &amp;ldquo;hot&amp;rdquo; methods when the system supports them and safe cold alternatives.&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Note: To run without sudo, your user must belong to the &lt;code&gt;libvirt&lt;/code&gt; and &lt;code&gt;kvm&lt;/code&gt; groups.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Note: To run without sudo, your user must belong to the &lt;code&gt;libvirt&lt;/code&gt; and &lt;code&gt;kvm&lt;/code&gt; groups.&lt;/p&gt;
+&lt;/blockquote&gt;</description></item></channel></rss>

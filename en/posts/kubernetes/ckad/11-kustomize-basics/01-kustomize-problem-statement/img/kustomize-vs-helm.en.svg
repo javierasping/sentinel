@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Two ways to produce environment-specific Kubernetes YAML</title>
+  <desc id="desc">Helm combines chart templates and environment values. Kustomize combines a YAML base and an overlay. Both produce rendered Kubernetes manifests.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker></defs>
+  <rect width="1200" height="620" rx="24" fill="#f7f9fc"/>
+  <text x="600" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Two ways to produce environment-specific Kubernetes YAML</text>
+  <rect x="55" y="88" width="525" height="430" rx="18" fill="#eaf3ff" stroke="#3973ac" stroke-width="2"/>
+  <rect x="620" y="88" width="525" height="430" rx="18" fill="#eaf7ef" stroke="#3b8a59" stroke-width="2"/>
+  <text x="317" y="127" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#17324d">HELM</text>
+  <text x="882" y="127" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#17324d">KUSTOMIZE</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#22364a">
+    <rect x="85" y="162" width="210" height="90" rx="12" fill="#fff" stroke="#6c8ebf" stroke-width="2"/><text x="190" y="198" font-size="18" font-weight="700">Chart templates</text><text x="190" y="226" font-size="16">Go templates</text>
+    <rect x="340" y="162" width="210" height="90" rx="12" fill="#fff" stroke="#6c8ebf" stroke-width="2"/><text x="445" y="198" font-size="18" font-weight="700">Environment values</text><text x="445" y="226" font-size="16">values.prod.yaml</text>
+    <rect x="190" y="320" width="255" height="76" rx="12" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/><text x="317" y="351" font-size="17" font-weight="700">Render / install</text><text x="317" y="378" font-size="15">helm template / upgrade</text>
+    <rect x="650" y="162" width="210" height="90" rx="12" fill="#fff" stroke="#82b366" stroke-width="2"/><text x="755" y="198" font-size="18" font-weight="700">Base</text><text x="755" y="226" font-size="16">shared YAML</text>
+    <rect x="905" y="162" width="210" height="90" rx="12" fill="#fff" stroke="#82b366" stroke-width="2"/><text x="1010" y="198" font-size="18" font-weight="700">Environment overlay</text><text x="1010" y="226" font-size="16">patches / transforms</text>
+    <rect x="755" y="320" width="255" height="76" rx="12" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/><text x="882" y="351" font-size="17" font-weight="700">Render / apply</text><text x="882" y="378" font-size="15">kubectl kustomize / apply -k</text>
+    <rect x="385" y="470" width="430" height="62" rx="14" fill="#fff" stroke="#526579" stroke-width="2"/><text x="600" y="509" font-size="20" font-weight="700">Rendered Kubernetes manifests</text>
+  </g>
+  <g fill="none" stroke="#526579" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M190 252 L260 318"/><path d="M445 252 L380 318"/><path d="M317 396 L450 466"/>
+    <path d="M755 252 L820 318"/><path d="M1010 252 L945 318"/><path d="M882 396 L750 466"/>
+  </g>
+  <text x="600" y="578" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#526579">Both generate YAML resources; Helm also manages charts and releases.</text>
+</svg>

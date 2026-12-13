@@ -2,7 +2,7 @@
 &lt;hr&gt;
 &lt;h2 id="1-create-and-install-the-base-vm"&gt;1 Create and install the base VM&lt;/h2&gt;
 &lt;p&gt;Create a clean Debian 13 VM, apply all updates and add the common software you want on all clones (guest agent, utilities, etc.). Minimal example:&lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;# Create the base VM (adjust CPU, RAM, disk, ISO and network to your environment)&lt;/span&gt;
+&lt;div class="code-block" data-code-block&gt;&lt;div class="code-block-full" id="code-block-df8d01f51c5cbd352051af94399874e5-0"&gt;&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;# Create the base VM (adjust CPU, RAM, disk, ISO and network to your environment)&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;virt-install &lt;span style="color:#ae81ff"&gt;\
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --name debian13-base &lt;span style="color:#ae81ff"&gt;\
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --memory &lt;span style="color:#ae81ff"&gt;4096&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;\
@@ -12,4 +12,6 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --os-variant debian12 &lt;span style="color:#ae81ff"&gt;\
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --network network&lt;span style="color:#f92672"&gt;=&lt;/span&gt;default,model&lt;span style="color:#f92672"&gt;=&lt;/span&gt;virtio &lt;span style="color:#ae81ff"&gt;\
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --noautoconsole
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Once the VM is created, install all the components you want this template to have: users, packages, etc.&lt;/p&gt;</description></item></channel></rss>
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;script type="application/json" class="code-block-data"&gt;{"copyButton":false,"expanded":false,"labels":{"code":"Code","copied":"Copied!","copy":"Copy","copyError":"Copy failed. Try again.","showAll":"Show all {count} lines","showLess":"Show fewer lines"},"language":"","preview":"","source":"# Create the base VM (adjust CPU, RAM, disk, ISO and network to your environment)\nvirt-install \\\n --name debian13-base \\\n --memory 4096 \\\n --vcpus 2 \\\n --disk path=/var/lib/libvirt/images/debian13-base.qcow2,size=20,format=qcow2 \\\n --cdrom /var/lib/libvirt/images/debian-13.1.0-amd64-netinst.iso \\\n --os-variant debian12 \\\n --network network=default,model=virtio \\\n --noautoconsole\n","title":"bash"}&lt;/script&gt;&lt;/div&gt;
+&lt;p&gt;Once the VM is created, install all the components you want this template to have: users, packages, etc.&lt;/p&gt;</description></item></channel></rss>
