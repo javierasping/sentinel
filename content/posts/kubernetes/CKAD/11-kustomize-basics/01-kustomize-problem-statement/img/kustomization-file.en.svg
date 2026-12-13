@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">How Kustomize uses kustomization.yaml</title>
+  <desc id="desc">The kustomization.yaml file lists a Deployment and a Service and configures the team=platform label. kustomize build produces rendered YAML without applying it to a cluster.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker></defs>
+  <rect width="1200" height="500" rx="24" fill="#f7f9fc"/>
+  <text x="600" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">The kustomization.yaml file defines the build</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#22364a">
+    <rect x="55" y="125" width="300" height="240" rx="18" fill="#eef4fb" stroke="#3973ac" stroke-width="2"/>
+    <text x="205" y="160" font-size="18" font-weight="700">k8s/ directory</text>
+    <rect x="90" y="185" width="230" height="62" rx="10" fill="#fff" stroke="#6c8ebf"/><text x="205" y="223" font-size="16">nginx-deployment.yaml</text>
+    <rect x="90" y="265" width="230" height="62" rx="10" fill="#fff" stroke="#6c8ebf"/><text x="205" y="303" font-size="16">nginx-service.yaml</text>
+    <rect x="440" y="125" width="320" height="240" rx="18" fill="#eaf7ef" stroke="#3b8a59" stroke-width="2"/>
+    <text x="600" y="160" font-size="18" font-weight="700">kustomization.yaml</text>
+    <rect x="475" y="185" width="250" height="68" rx="10" fill="#fff" stroke="#82b366"/><text x="600" y="215" font-size="16" font-weight="700">resources</text><text x="600" y="239" font-size="14">Deployment + Service</text>
+    <rect x="475" y="270" width="250" height="62" rx="10" fill="#fff" stroke="#82b366"/><text x="600" y="307" font-size="16">labels: team=platform</text>
+    <rect x="845" y="125" width="300" height="240" rx="18" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/>
+    <text x="995" y="160" font-size="18" font-weight="700">kustomize build k8s</text>
+    <rect x="880" y="205" width="230" height="105" rx="10" fill="#fff" stroke="#d6b656"/><text x="995" y="245" font-size="17" font-weight="700">Rendered YAML</text><text x="995" y="276" font-size="15">resources + label</text>
+  </g>
+  <g fill="none" stroke="#526579" stroke-width="2.5" marker-end="url(#arrow)"><path d="M355 245 L435 245"/><path d="M760 245 L840 245"/></g>
+  <rect x="300" y="410" width="600" height="54" rx="14" fill="#fde9e7" stroke="#c0504d" stroke-width="2"/>
+  <text x="600" y="444" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#773b39">build displays the output; it does not apply it to the cluster</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Kustomize composition with API, Redis, and a database</title>
+  <desc id="desc">Each of the api, cache, and db directories lists its manifests in a local kustomization.yaml. The root k8s/kustomization.yaml composes the three folders to render or apply the full set.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker></defs>
+  <rect width="1200" height="600" rx="24" fill="#f7f9fc"/>
+  <text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">The root composes API, Redis, and database</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#22364a">
+    <rect x="55" y="95" width="330" height="150" rx="16" fill="#eef4fb" stroke="#3973ac" stroke-width="2"/><text x="220" y="130" font-size="18" font-weight="700">api/</text><text x="220" y="161" font-size="14">api-depl.yaml · service.yaml</text><text x="220" y="203" font-size="15" font-weight="700">kustomization.yaml</text>
+    <rect x="435" y="95" width="330" height="150" rx="16" fill="#eaf7ef" stroke="#3b8a59" stroke-width="2"/><text x="600" y="130" font-size="18" font-weight="700">cache/ (Redis)</text><text x="600" y="161" font-size="14">config · deployment · service</text><text x="600" y="203" font-size="15" font-weight="700">kustomization.yaml</text>
+    <rect x="815" y="95" width="330" height="150" rx="16" fill="#fff7e6" stroke="#d6a84f" stroke-width="2"/><text x="980" y="130" font-size="18" font-weight="700">db/ (database)</text><text x="980" y="161" font-size="14">config · deployment · service</text><text x="980" y="203" font-size="15" font-weight="700">kustomization.yaml</text>
+    <rect x="280" y="330" width="640" height="105" rx="18" fill="#e5f4ed" stroke="#3b8a59" stroke-width="2"/><text x="600" y="368" font-size="19" font-weight="700">k8s/kustomization.yaml</text><text x="600" y="402" font-size="16">resources: api/ · cache/ · db/</text>
+    <rect x="100" y="495" width="430" height="70" rx="14" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/><text x="315" y="525" font-size="17" font-weight="700">kustomize build k8s</text><text x="315" y="548" font-size="14">renders; does not apply</text>
+    <rect x="670" y="495" width="430" height="70" rx="14" fill="#fde9e7" stroke="#c0504d" stroke-width="2"/><text x="885" y="525" font-size="17" font-weight="700">kubectl apply -k k8s</text><text x="885" y="548" font-size="14">applies to the cluster</text>
+  </g>
+  <g fill="none" stroke="#526579" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M220 245 L390 325"/><path d="M600 245 L600 325"/><path d="M980 245 L810 325"/><path d="M460 435 L370 490"/><path d="M740 435 L830 490"/>
+  </g>
+</svg>

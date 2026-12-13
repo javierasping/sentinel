@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Transformaciones raíz y por componente</title>
+  <desc id="desc">La API y la base de datos tienen Kustomizations hijas con etiquetas y sufijos propios. La Kustomization raíz añade etiquetas, namespace, prefijo y anotación a los recursos compuestos; la base de datos también transforma la imagen database.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#526579"/></marker></defs>
+  <rect width="1200" height="640" rx="24" fill="#f7f9fc"/>
+  <text x="600" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Las hijas personalizan; la raíz aplica lo compartido</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#22364a">
+    <rect x="55" y="95" width="330" height="190" rx="16" fill="#eef4fb" stroke="#3973ac" stroke-width="2"/><text x="220" y="132" font-size="19" font-weight="700">api/</text><text x="220" y="170" font-size="15">feature: api</text><text x="220" y="200" font-size="15">nameSuffix: -web</text><text x="220" y="247" font-size="14">api-depl.yaml + api-service.yaml</text>
+    <rect x="815" y="95" width="330" height="190" rx="16" fill="#fff7e6" stroke="#d6a84f" stroke-width="2"/><text x="980" y="132" font-size="19" font-weight="700">db/</text><text x="980" y="170" font-size="15">feature: db</text><text x="980" y="200" font-size="15">nameSuffix: -storage</text><text x="980" y="247" font-size="14">database → database:v1</text>
+    <rect x="270" y="365" width="660" height="155" rx="18" fill="#eaf7ef" stroke="#3b8a59" stroke-width="2"/><text x="600" y="404" font-size="19" font-weight="700">k8s/kustomization.yaml</text><text x="600" y="440" font-size="15">resources: api/, db/</text><text x="600" y="472" font-size="15">department · namespace · namePrefix · commonAnnotations</text><text x="600" y="500" font-size="13">se aplica a la composición completa</text>
+    <rect x="370" y="560" width="460" height="54" rx="14" fill="#fff2cc" stroke="#d6b656" stroke-width="2"/><text x="600" y="594" font-size="17" font-weight="700">kustomize build k8s → revisar la salida</text>
+  </g>
+  <g fill="none" stroke="#526579" stroke-width="2.5" marker-end="url(#arrow)"><path d="M220 285 L390 360"/><path d="M980 285 L810 360"/><path d="M600 520 L600 555"/></g>
+  <text x="600" y="632" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#526579">La transformación de imagen sustituye la referencia configurada en la base.</text>
+</svg>
